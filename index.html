@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Redirecting...</title>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      // Replace "theboulevard" with your custom scheme
+      window.location.href = `theboulevard://auth?${params.toString()}`;
+    </script>
+  </head>
+  <body>
+    Redirecting to The Boulevard app...
+  </body>
+</html>
